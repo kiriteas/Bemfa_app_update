@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "apkUrl": "https://mybemfacontrol.oss-cn-shenzhen.aliyuncs.com/BemfaControlVer1.2.0.apk",
+  "changelog": "1. 修复布局模式无法保存布局问题\n2. 增加设备页面卡片历史时间展示\n3.增加设备页面定时功能\n4.增加水泵卡片对应水泵超压效果展示"
+}
